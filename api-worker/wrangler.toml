@@ -1,0 +1,14 @@
+name = "monorepo-api-worker"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "monorepo_db"
+# database_id is shared across all three workers. Set by the Deploy button or paste the same id in each wrangler.toml.
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+# Shared KV namespace id — same value in api-worker, admin-worker wrangler.toml.
+id = "00000000000000000000000000000000"

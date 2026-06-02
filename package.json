@@ -1,0 +1,23 @@
+{
+  "name": "cf-workers-monorepo-shared-bindings",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "api-worker",
+    "admin-worker",
+    "cron-worker"
+  ],
+  "scripts": {
+    "dev:api": "cd api-worker && wrangler dev",
+    "dev:admin": "cd admin-worker && wrangler dev",
+    "dev:cron": "cd cron-worker && wrangler dev",
+    "deploy:api": "cd api-worker && wrangler deploy",
+    "deploy:admin": "cd admin-worker && wrangler deploy",
+    "deploy:cron": "cd cron-worker && wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250525.0",
+    "typescript": "^5.5.2",
+    "wrangler": "^4.0.0"
+  }
+}

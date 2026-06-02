@@ -1,0 +1,14 @@
+name = "monorepo-admin-worker"
+main = "src/index.ts"
+compatibility_date = "2026-05-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "monorepo_db"
+# Same database_id as api-worker and cron-worker.
+database_id = "00000000-0000-0000-0000-000000000000"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+# Same KV namespace id as api-worker.
+id = "00000000000000000000000000000000"
